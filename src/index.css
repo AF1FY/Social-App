@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.container{
+  @apply container mx-auto;
+}
+
+.duck{
+  margin-inline: auto;
+  width: 90%;
+}
+/* Md screen */
+@media (min-width: 768px) {
+  .duck{
+    width: 60%;
+  }
+}
+
+/* Lg screen */
+@media (min-width: 1024px) {
+  .duck{
+    width: 50%;
+  }
+}
+
+/* XL screen */
+@media (min-width: 1280px) {
+  .duck{
+    width: 40%;
+  }
+}

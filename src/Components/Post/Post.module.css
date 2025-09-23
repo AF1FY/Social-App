@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+#comment-form button{
+    background-image: none;
+    cursor: pointer;
+    @apply text-sky-600 hover:text-sky-400 font-semibold dark:hover:text-white transition-colors duration-300;
+}
+textarea{
+    &:focus{
+        border: none;
+        outline: 2px solid var(--color-sky-600);
+    }
+}

@@ -1,0 +1,9 @@
+.shineBtn {
+    background-image: linear-gradient(325deg, hsl(217 100% 56%) 0%, hsl(194 100% 69%) 55%, hsl(217 100% 56%) 90%);
+    background-size: 280%;
+    background-position: initial;
+    color: rgb(255, 255, 255);
+    font-size: 1rem;
+    padding: 0.6rem 1.4rem;
+    transition: 0.8s;
+}

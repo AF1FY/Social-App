@@ -1,0 +1,11 @@
+input:focus {
+    border: 0;
+    outline-color: var(--color-sky-600);
+    box-shadow: 0 0 10px var(--color-sky-600);
+    scale: 1.01;
+}
+
+input {
+    transition: scale 300ms;
+    border-color: var(--color-sky-600);
+}
